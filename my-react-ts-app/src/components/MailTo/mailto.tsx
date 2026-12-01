@@ -13,7 +13,7 @@ const Mailto: React.FC<mailtoProps> = ({ email }) => {
         src={mailLogo}
         className="logo"
         alt="Mein Logo"
-        style={{ userSelect: 'none', width: '100px', height: '110' }}
+        style={{ userSelect: 'none' }}
       />
     </a>
   );
