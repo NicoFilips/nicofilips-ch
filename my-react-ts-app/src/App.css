@@ -1,4 +1,6 @@
 #root {
+  box-sizing: border-box;
+  width: 100%;
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;
@@ -164,6 +166,9 @@
 .social-links {
   position: relative;
   z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 /* Tooltips */
@@ -213,8 +218,8 @@
   }
 
   .logo {
-    height: 4em;
-    padding: 0.8em;
+    height: 2.6em;
+    padding: 0.5em;
   }
 
   .action-buttons {

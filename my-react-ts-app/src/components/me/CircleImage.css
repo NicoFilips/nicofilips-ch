@@ -65,7 +65,7 @@
 @media (max-width: 480px) {
   .circle-image-container {
     transform: scale(0.7);
-    margin-bottom: 1rem;
+    margin-bottom: -0.5rem;
   }
 
   .circle-image {

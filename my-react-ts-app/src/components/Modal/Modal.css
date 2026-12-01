@@ -28,6 +28,8 @@
   border: 1px solid rgba(100, 108, 255, 0.2);
   padding: 32px 36px;
   position: relative;
+  box-sizing: border-box;
+  text-align: left;
   border-radius: 16px;
   max-width: 700px;
   max-height: 80vh;
@@ -109,7 +111,8 @@
   .modal-content {
     padding: 20px;
     max-height: 85vh;
-    width: 94%;
+    max-height: 85dvh;
+    width: calc(100% - 24px);
   }
 
   .modal-content h2 {
